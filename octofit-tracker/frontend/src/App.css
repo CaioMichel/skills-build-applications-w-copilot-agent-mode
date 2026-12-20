@@ -1,0 +1,50 @@
+body {
+  background: linear-gradient(135deg, #eef6ff 0%, #fff7ed 100%);
+  color: #24324a;
+  min-height: 100vh;
+}
+
+.octofit-navbar {
+  background: #173b67;
+  box-shadow: 0 2px 12px rgba(23, 59, 103, 0.25);
+}
+
+.octofit-navbar .navbar-brand,
+.octofit-navbar .nav-link {
+  color: #fff !important;
+  font-weight: 600;
+}
+
+.octofit-navbar .nav-link.active {
+  color: #ffd166 !important;
+  border-bottom: 2px solid #ffd166;
+}
+
+.app-logo {
+  height: 44px;
+  width: auto;
+}
+
+.card {
+  border: 0;
+  border-top: 4px solid #3b82f6;
+  background: rgba(255, 255, 255, 0.96);
+}
+
+.table thead {
+  background: #3b82f6;
+  color: #fff;
+}
+
+.table tbody tr:nth-child(even) {
+  background: #eff6ff;
+}
+
+.btn-primary {
+  background: #2563eb;
+  border-color: #2563eb;
+}
+
+.display-6 {
+  color: #173b67 !important;
+}
